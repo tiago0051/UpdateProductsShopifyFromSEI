@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="MySqlConnector" Version="2.4.0" />
+      <PackageReference Include="ShopifySharp" Version="6.25.4" />
+      <PackageReference Include="ShopifySharp.Extensions.DependencyInjection" Version="1.9.0" />
+    </ItemGroup>
+
+</Project>
